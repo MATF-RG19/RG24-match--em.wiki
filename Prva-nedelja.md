@@ -3,4 +3,4 @@
 * Podesene table za igru
 # Plan za narednu nedelju:
 * Postaviti objekte na tablu
-* Implementirati kretanje objekata
+* Postaviti osvetljenje
